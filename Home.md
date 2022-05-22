@@ -1,1 +1,0 @@
-Here lies a page wiki of documentation and references of technologies used in this project.
